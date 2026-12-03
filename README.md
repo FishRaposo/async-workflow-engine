@@ -86,18 +86,18 @@ See [docs/architecture.md](docs/architecture.md) for sequence and state diagrams
 ```bash
 cd async-workflow-engine
 
-# 1. Create a venv and install the self-contained package
+## 1. Create a venv and install the self-contained package
 python -m venv .venv
 .venv/Scripts/python -m pip install -e ".[dev]"
 
-# 2. (Optional) start infrastructure for the DB/broker paths
+## 2. (Optional) start infrastructure for the DB/broker paths
 make docker-up          # PostgreSQL + Redis
 cp .env.example .env
 
-# 3. Run the API
+## 3. Run the API
 make dev                # uvicorn on :8000
 
-# 4. Run the demo (no DB / keys / broker needed)
+## 4. Run the demo (no DB / keys / broker needed)
 make demo
 ```
 
