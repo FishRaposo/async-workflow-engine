@@ -187,3 +187,6 @@ See [docs/roadmap.md](docs/roadmap.md) for deliberately deferred product work. T
 ## Related Projects
 
 The package vendors its required infrastructure import closure under `workflow_engine.internal.vendor_core`; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Packaging is self-contained: the verified wheel has no sibling-repository or Git-URL runtime dependency.
+---
+
+Built by [Vinícius Raposo](https://fishraposo.github.io) — more work, and contact for fixed-price engagements.
